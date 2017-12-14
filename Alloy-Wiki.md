@@ -16,7 +16,7 @@ To start go to the [Getting Started] page and it will walk you through setting u
  - Creating your own states
  - Sensor Input
 
-** How It Works **
+**How It Works**
  - Vectors
  - Drive Train Inputs and Mappers
  - PID control 
