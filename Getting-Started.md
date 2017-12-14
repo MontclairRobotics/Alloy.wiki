@@ -8,12 +8,12 @@ The first thing when setting up an Alloy robot is to download the .jar file and 
 
 
 ### Step 2: 
-Once you have everything set up you can now start writing code for your robot
+Once you have everything set up you can now start writing code for your robot. 
+The first thing you should do is create a class named *Robot*, this is where you will be writing the main code for the robot.
+**Note:** You can organize your code how you want, but in keeping with conventions the code will be stored in TeamCode/src/main/java/org/firstinspires/ftc/teamcode
+
+All robots using Alloy as their core framework need to extend the [Alloy]() Class
 ```Java
 public class robot extends Alloy{
-   @Override
-   public void setup(){
-      
-   }
 }
 ```
