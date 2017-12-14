@@ -9,10 +9,11 @@ The first thing when setting up an Alloy robot is to download the .jar file and 
 
 ### Step 2: 
 Once you have everything set up you can now start writing code for your robot
-``
+```Java
 public class robot extends Alloy{
    @Override
    public void setup(){
+      
    }
 }
-``
+```
