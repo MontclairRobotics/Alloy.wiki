@@ -1,6 +1,6 @@
 ### This tutorial will walk you through setting up a basic alloy robot
 
-**Note:** You must first set up an FTC robot project using the official [FTC project files](https://github.com/ftctechnh/ftc_app), this tutorial also assumes that you are using [Android Studio](https://developer.android.com/studio/index.html) that can be  
+**Note:** You must first set up an FTC robot project using the official [FTC project files](https://github.com/ftctechnh/ftc_app), this tutorial also assumes that you are using [Android Studio](https://developer.android.com/studio/index.html)
 
 ### Step 1: Installing alloy
 The first thing when setting up an Alloy robot is to download the .jar file and add it as a dependency you can get that [Here]()
