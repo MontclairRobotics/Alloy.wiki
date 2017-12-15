@@ -1,4 +1,4 @@
-# How It works 
+### How It works 
 Alloy takes care of telemetry operated (teleop) functions after they have been defined, so the user does not have to worry about it. 
 
 Example
