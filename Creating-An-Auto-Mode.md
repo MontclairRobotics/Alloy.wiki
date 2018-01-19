@@ -47,6 +47,8 @@ public class SquareAuto extends SimpeAutonomous{
 When you tell the auto mode to execute commands it adds the commands to the state machine and then executes the states in the order that they were added so things like the example posted above are possible
 
 
+## Which auto structure should you use?
+
 |      	| Default FTC autonomous                                                                                      	| Simple Auto                                                                                                                                                      	| Alloy auto                                                                                                                                     	|
 |------	|-------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------------------------	|------------------------------------------------------------------------------------------------------------------------------------------------	|
 | Pros 	| - Most customizable <br> - Easy to integrate                                                                    	| - Easy straightforward to code <br> - Best for new coders <br> - Abstracts away more complex concepts making anyone able to write extensive auto code                      	| - Good mix between both <br> - Allows for more complex, versatile auto modes <br> - Incorporates tools for creating high functioning auto modes           	|
