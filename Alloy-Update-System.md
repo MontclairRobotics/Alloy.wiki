@@ -2,7 +2,7 @@
 The update system backend is quite complex and uses advanced java techniques like reflection to add things to the updater, but adding items to the updater is very simple.
 
 ## How to use it
-Setting things to be updated is very easy, all you have to do is annotate the method with the @Update tag
+Setting things to be updated is very easy, all you have to do is annotate the method with the `@Update` tag
 Ex:
 ```Java
 @Update
