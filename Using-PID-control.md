@@ -38,7 +38,7 @@ examplePID.setTarget(500); // It will aim to get 500 encoder ticks
 ```
 If you do not understand how alloy inputs class see the [Input]() wiki page.
 
-For the last step, we need to actually apply the output of the PID, in this case, the thing that we can control is the motor power, so we will set the motor power to the output of the PID using `PID.get(0)`. NOTE: Even though the PID updates itself, the thing using the PID still has to be updated to apply the correction. 
+For the last step, we need to actually apply the output of the PID, in this case, the thing that we can control is the motor power, so we will set the motor power to the output of the PID using `PID.get()`. NOTE: Even though the PID updates itself, the thing using the PID still has to be updated to apply the correction. 
 
 ### Step 3: Applying the output
 
