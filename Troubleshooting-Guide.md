@@ -1,0 +1,1 @@
+Welcome to the troubleshooting guide, hopefully this will help you solve any problems you encounter while using Alloy. If the problem persists or you find out that the problem is being caused by Alloy, please file an [issue]() so we can help you or fix the problem.
