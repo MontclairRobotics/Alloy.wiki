@@ -11,7 +11,7 @@ Each term can be tuned using the P, I, and D values so that some have more effec
 
 ## How to implement PID
 
-Implementing PID is a rather simple process. The PID class takes care of the updating itself, so all you have to do is create the object, set the input and target, and apply the output. Tuning of the PID values will also be very important in order to get a working PID controller 
+Implementing PID is a rather simple process. The PID class takes care of the updating itself, so all you have to do is create the object, set the input and target, and apply the output. Tuning of the PID values will also be very important in order to get a working PID controller. 
 
 ### Step 1: Create the PID
 
