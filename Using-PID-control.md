@@ -1,7 +1,7 @@
 ## What is PID?
 
 PID is a control system that can automatically correct an error, given a current state and a target.
-For example, with a thermostat, one way you could control the temperature is by outputting a certain amount of heat if it is under the target temperature, and then turning off the heat when it gets above this temperature. Although this would work, it would constantly be oscillating between hot and cold or at least a few degrees of the target. However, a PID controller would increase the amount of heat when it is far under the temperature, and slow down as it gets closer and closer to the target, and then control the heat so it stays accurate and close to the target temperature.  
+For example, with a thermostat, one way you could control the temperature is by outputting a certain amount of heat if it is under the target temperature, and then turning off the heat when it gets above this temperature. Although this would work, it would constantly be oscillating between hot and cold or at least a few degrees of the target. However, a PID controller would increase the amount of heat when it is far under the temperature, and slow down as it gets closer and closer to the target. Therefore, control the heat so it stays accurate and close to the target temperature.  
 
 ## How it works
 
