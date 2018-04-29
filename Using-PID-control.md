@@ -5,13 +5,13 @@ For example, with a thermostat, one way you could control the temperature is by 
 
 ## How it works
 
-PID control continuously calculates a correction on the error as a function of time e(t), it uses 3 terms, the proportional term <a href="https://www.codecogs.com/eqnedit.php?latex=e(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?e(t)" title="e(t)" /></a>, the derivative term <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{de}{dt}e(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{de}{dt}e(t)" title="\frac{de}{dt}e(t)" /></a>, and the integral term <a href="https://www.codecogs.com/eqnedit.php?latex=\int&space;e(t)&space;dt" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\int&space;e(t)&space;dt" title="\int e(t) dt" /></a> .
-Each term can be tuned using the P, I, and D values so that some have more effect or weight on the correction, the resulting equation looks like this: 
+PID control continuously calculates a correction on the error as a function of time e(t). It uses 3 terms: the proportional term <a href="https://www.codecogs.com/eqnedit.php?latex=e(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?e(t)" title="e(t)" /></a>, the derivative term <a href="https://www.codecogs.com/eqnedit.php?latex=\frac{de}{dt}e(t)" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\frac{de}{dt}e(t)" title="\frac{de}{dt}e(t)" /></a>, and the integral term <a href="https://www.codecogs.com/eqnedit.php?latex=\int&space;e(t)&space;dt" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\int&space;e(t)&space;dt" title="\int e(t) dt" /></a> .
+Each term can be tuned using the P, I, and D values so that some have more effect or weight on the correction. The resulting equation looks like this: 
 <a href="https://www.codecogs.com/eqnedit.php?latex=P&space;*&space;e(t)&space;&plus;&space;D&space;*&space;\frac{\mathrm{d}&space;e}{\mathrm{d}&space;t}&space;&plus;&space;I&space;*&space;\int&space;e(t)&space;\mathrm{d}t" target="_blank"><img src="https://latex.codecogs.com/gif.latex?P&space;*&space;e(t)&space;&plus;&space;D&space;*&space;\frac{\mathrm{d}&space;e}{\mathrm{d}&space;t}&space;&plus;&space;I&space;*&space;\int&space;e(t)&space;\mathrm{d}t" title="P * e(t) + D * \frac{\mathrm{d} e}{\mathrm{d} t} + I * \int e(t) \mathrm{d}t" /></a>
 
 ## How to implement PID
 
-Implementing PID is a rather simple process, the PID class takes care of the updating itself, so all you have to do is create the object, set the input and target, and apply the output. Tuning of the PID values will also be very important to getting a working PID controller 
+Implementing PID is a rather simple process. The PID class takes care of the updating itself, so all you have to do is create the object, set the input and target, and apply the output. Tuning of the PID values will also be very important in order to get a working PID controller 
 
 ### Step 1: Create the PID
 
