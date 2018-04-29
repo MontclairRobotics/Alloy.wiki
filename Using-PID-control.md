@@ -19,7 +19,7 @@ Implementing PID is a rather simple process. The PID class takes care of the upd
 PID examplePID = new PID(0, 0, 0); 
 // Right now this PID will not do anything because the weights are set to 0, we will change this later
 ```
-That's it, that's how easy it is to make a PID, but now we have to set the target and input, for this example, we will use a motor being set to an encoder position. 
+That's it! That's how easy it is to make a PID, but now we have to set the target and input. For this example, we will use a motor being set to an encoder position. 
 
 ### Step 2: setting the target and input
 
@@ -36,9 +36,9 @@ examplePID.setInput(
 examplePID.setTarget(500); // It will aim to get 500 encoder ticks
 
 ```
-If you do not understand how alloy inputs class see the [Input]() wiki page.
+If you do not understand how alloy inputs class, see the [Input]() wiki page.
 
-For the last step, we need to actually apply the output of the PID, in this case, the thing that we can control is the motor power, so we will set the motor power to the output of the PID using `PID.get()`. NOTE: Even though the PID updates itself, the thing using the PID still has to be updated to apply the correction. 
+For the last step, we need to actually apply the output of the PID. In this case, the thing that we will be controlling is the motor power and we will do this by setting the motor power to the output of the PID using `PID.get()`. NOTE: Even though the PID updates itself, the thing using the PID still has to be updated to apply the correction. 
 
 ### Step 3: Applying the output
 
