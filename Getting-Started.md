@@ -25,12 +25,32 @@ After this you will need to implement the methods that come from the [Alloy](htt
 
 ```Java
 public class robot extends Alloy{
-    @Override
-    public void initialization(){
+   /**
+     * The robotSetup is where all code specific to robot setup is placed
+     * If you only have one teleop this can be done in the initialization 
+     * Method. robotSetup is called right after the robot core is initialized
+     */
+    public void robotSetup(){
+
     }
     
-    @Override
-    public void periodic(){
+    /**
+     * The initialization method is were everything specific to the OpMode
+     * Should be set up. Initialization will be the first thing called after
+     * The robot setup. 
+     */
+    public void initialization(){
+
+    }
+
+    /**
+     * Although most of the periodic actions are taken care by the updater, the user may want to
+     * add their own methods and code that need to be updated or run periodically, this can be done in
+     * the periodic() method
+     * periodic will be run every loop.
+     */
+    public abstract void periodic(){
+    
     }
 }
 ```
