@@ -21,8 +21,9 @@ public class robot extends Alloy{
 }
 ```
 
-After this you will need to implement the methods that come from the [Alloy](https://github.com/GarrettBurroughs/Alloy/blob/master/src/main/java/org/montclairrobotics/alloy/core/Alloy.java) Class, the initialization() and periodic() methods. 
+After this, you will need to implement the different control methods. These are `robotSetup()`, `initialization()`, and `periodic()`. The robot class itself normally acts like a teleop mode, but if you want to have multiple teleop modes, only define a `robotSetup()` in the robot class, and have the teleop modes extend the robot class and implement, and implement the `robotSetup()` and `initialization()` there.
 
+You can read more about the control methods and multiple teleop modes [here]()
 ```Java
 public class robot extends Alloy{
    /**
@@ -54,4 +55,13 @@ public class robot extends Alloy{
     }
 }
 ```
+
+##### Robot setup & initialization
+These methods both have the same functionality unless you wish to use multiple teleop modes. This is where you should define any components for the robot, and setup any objects or variables that your robot will need to use during runtime.
+
+##### periodic
+This method is called every loop, and is useful for updating any information or variables, as well as controlling any systems that are not already handled by the alloy framework remember, alloy has its own updating system, so most things are already being updated automatically and should not be updated here. 
+
+### Step 3: Drivetrain setup
+
 
