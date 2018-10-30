@@ -60,8 +60,37 @@ public class robot extends Alloy{
 These methods both have the same functionality unless you wish to use multiple teleop modes. This is where you should define any components for the robot, and setup any objects or variables that your robot will need to use during runtime.
 
 ##### periodic
-This method is called every loop, and is useful for updating any information or variables, as well as controlling any systems that are not already handled by the alloy framework remember, alloy has its own updating system, so most things are already being updated automatically and should not be updated here. 
+This method is called every loop and is useful for updating any information or variables, as well as controlling any systems that are not already handled by the alloy framework remember, alloy has its own updating system, so most things are already being updated automatically and should not be updated here. 
 
 ### Step 3: Drivetrain setup
+
+Before you continue on by setting up your drivetrain, you will need to figure out what type of drivetrain you have, and what mapper or drivetrain object you should use. The drivetrain code can be fully customizable but has a few built-in features that make coding the robot much easier. You can read more about [The built-in drivetrains and how to create custom ones Here]()
+
+For this guide, we will be using a general purpose tank drivetrain that has 2 motors on each side. Since the tank drivetrain is built in, it can be created quite easily.
+
+Before any drivetrain is created, you will need to create the motors, and the motor modules. We will create one module consisting of 2 motors for each side.
+
+```Java
+FTCMotor r1, r2, l1, l2;
+
+r1 = new FTCMotor("right_front");
+r1 = new FTCMotor("right_front");
+l2 = new FTCMotor("right_front");
+l2 = new FTCMotor("right_front");
+
+DriveModule rightModule = new DriveModule(
+    new XY(1, 0), // Specify the module
+    r1, r2 // Add the motors
+);
+
+DriveModule rightModule = new DriveModule(
+    new XY(-1, 0), // Specify the module is on the left side
+    l1, l2
+);
+```
+
+As you can see, the modules were defined to be on the right and left sides by using a Cartesian vector. If you are unfamiliar with vectors, for this case you can think of them as being coordinates, so -1 would refer as one unit to the left and 1 would refer to one unit to the right. The unit does not matter, as long as it is consistent. So in this situation the motors would be evenly spaced on either side of the robot.
+
+
 
 
