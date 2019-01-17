@@ -1,5 +1,7 @@
 ### This tutorial will walk you through setting up a basic alloy robot
 
+The robot created in this example will be a basic tank drive robot with 1 simple intake mechanism
+
 **Note:** You must first set up an FTC robot project using the official [FTC project files](https://github.com/ftctechnh/ftc_app), this tutorial also assumes that you are using [Android Studio](https://developer.android.com/studio/index.html)
 
 ### Step 1: Installing alloy
@@ -91,6 +93,37 @@ DriveModule rightModule = new DriveModule(
 
 As you can see, the modules were defined to be on the right and left sides by using a Cartesian vector. If you are unfamiliar with vectors, for this case you can think of them as being coordinates, so -1 would refer as one unit to the left and 1 would refer to one unit to the right. The unit does not matter, as long as it is consistent. So in this situation the motors would be evenly spaced on either side of the robot.
 
+**note:** For use with FRC, you will need to include encoders on your motor modules to allow for more complete control and regulation of speed
+
+Once you have your modules created, you will need to add them to a drive train. Built in drive trains in Alloy come with built in mappers, but if you wish to create your own, you will need to specify the mapper. 
+
+Since we are creating a tank drive, this is very easy
+
+```java
+DriveTrain driveTrain = new TankDrive(rightModule, leftModule);
+```
+
+#### Input
+You now need to create and assign an input to your drivetrain. Alloy has a number of built-in inputs for easily mapping a controller, but for the most basic case, a joystick can be passed directly as an input
+
+```java
+// create a new drive stick, accessing the gamepad1 from the `RobotCore` class and specify the right side
+FTCJoystic driveStick = new FTCJoystick(RobotCore.getGamepad1(), FTCJoystick.Side.RIGHT);
+```
+
+You may want to add modifiers to this joystick, such as inverting, squaring, or adding a dead zone to the joystick. These are considered "Steps" that get applied in order to the input. You can create your own steps, but alloy also has some build in, for example, we will add a dead zone. 
+
+```java
+// A deadzone will make a small zone on the joystick amount to 0 input, this way, very small nudges do not affect the 
+// input
+driveStick.addStep(new Deadzone());
+```
+You can add as many steps as you want. They will be applied in order from first added to last added.
 
 
+The last thing to do is to set the input to the drivetrain
+
+```java
+drivetrain.setInput(driveStick);
+```
 
