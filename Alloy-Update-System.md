@@ -1,6 +1,5 @@
 ## Alloy Updater
-The update system backend is quite complex and uses advanced java techniques like reflection to add things to the updater, but adding items to the updater is very simple.
-
+The alloy update system uses annotations to find methods that will be run by the updater
 ## How to use it
 Setting things to be updated is very easy, all you have to do is annotate the method with the `@Update` tag
 Ex:
@@ -38,9 +37,3 @@ public void controlUpdate(){
     // This code will run first
 }
 ```
-
-
-## How it works
-*Warning: concepts used in the updater are rather advanced, do not try to change updater functionality if you do not know what you are doing*
-
-The updater uses java reflections to get all of the update methods into the updater. Java reflection is a way to access methods, classes, and attributes without knowing their names. By getting all reflections in a package, the updater can then obtain all classes contained in that package. The updater is then able to get all methods with the `@Update` annotation. Once the methods have been obtained, the object updater can call those methods on specific objects. To invoke a method on an object, you need a reference to the, unless using a static method. This is why the `@Update` annotation can only be used in a component, because Alloy keeps a static reference to all of the components, so their respected methods can be called each update loop. 
